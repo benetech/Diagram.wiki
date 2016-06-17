@@ -1,3 +1,5 @@
-Welcome to the Diagram wiki!
+Welcome to the DIAGRAM wiki!
 
-Minutes from DIAGRAM TASC Meetings.
+# Meetings
+
+[[TASC Meeting Minutes]] will be recorded here.
